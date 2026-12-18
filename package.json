@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "node next-portable.cjs dev --webpack",
     "build": "node next-portable.cjs build --webpack",
-    "start": "next start",
+    "start": "serve out -l 3000",
     "test": "node verify.cjs"
   },
   "keywords": [],
@@ -13,16 +13,17 @@
   "license": "ISC",
   "dependencies": {
     "@fontsource-variable/manrope": "^5.3.2",
+    "@next/swc-wasm-nodejs": "16.5.3",
     "@tailwindcss/postcss": "^4.3.5",
     "lucide-react": "^1.94.0",
     "next": "16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "tailwindcss": "^4.3.5",
-    "@next/swc-wasm-nodejs": "16.5.3"
+    "tailwindcss": "^4.3.5"
   },
   "private": true,
   "devDependencies": {
-    "playwright-core": "^1.66.1"
+    "playwright-core": "^1.66.1",
+    "serve": "^14.2.8"
   }
 }

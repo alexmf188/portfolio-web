@@ -12,3 +12,4 @@ node_modules/
 /test*.png
 /thumb.png
 !.env.production
+/out/

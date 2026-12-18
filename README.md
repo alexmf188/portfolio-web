@@ -9,3 +9,9 @@ El identificador público predeterminado está en .env.production. Para usar otr
 ## Contenido
 
 Edita app/data.js para actualizar trayectoria y habilidades. Los datos de contacto y el espacio para proyectos están en app/page.jsx. La fotografía y el PDF descargable están en public. Revisa los datos personales antes de publicar.
+
+## Despliegue estático en Render
+
+En Render, selecciona **New → Blueprint**, conecta el repositorio y revisa el servicio definido en `render.yaml`. También puedes usar **New → Static Site** con la rama `main`, el comando `npm ci && npm run build` y el directorio de publicación `out`. No hace falta un comando de arranque en Render.
+
+Para revisar la exportación localmente, ejecuta `npm run build` y `npm start`. El servidor de vista previa sirve los archivos de `out` en el puerto 3000. No subas esa carpeta a Git.
